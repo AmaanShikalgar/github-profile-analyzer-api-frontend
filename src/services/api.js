@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'https://github-profile-analyzer-api-9nq0.onrender.com';
+export const BASE_URL = 'https://github-profile-analyzer-api-9nq0.onrender.com';
 
 const api = axios.create({ baseURL: BASE_URL });
 

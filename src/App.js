@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import SearchBar from './components/SearchBar';
 import ProfileCard from './components/ProfileCard';
 import StoredProfiles from './components/StoredProfiles';
-import { analyzeProfile, getAllProfiles } from './services/api';
+import { analyzeProfile, getAllProfiles, BASE_URL } from './services/api';
 import './App.css';
 
 export default function App() {
@@ -66,7 +66,7 @@ export default function App() {
               <div className="brandSub">Analyze public profiles · store insights</div>
             </div>
           </div>
-          <a className="apiPill" href="https://github-profile-analyzer-api-9622.up.railway.app" target="_blank" rel="noreferrer">
+          <a className="apiPill" href={BASE_URL} target="_blank" rel="noreferrer">
             <span className="apiDot" />
             API live
           </a>
